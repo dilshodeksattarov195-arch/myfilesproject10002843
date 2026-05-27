@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggercelete",
+        "uuid": 24353138,
+        "checksum": "8dk6nl"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
